@@ -32,39 +32,73 @@ hobbies: [Anime, Gym, Reading, Tech]
 
 ### Wawa Qhali: skin photo screening with AI
 
-Mobile app that looks for signs of acute urticaria in a photo and estimates how severe it is, to help people decide whether to see a doctor. University project, team of 4.
+Android app that helps parents of children aged 1 to 4 decide whether a rash needs a doctor. The image model runs on the phone, and an LLM with RAG writes the guidance. University project, team of 4.
 
-**My part:** software architecture, cloud and DevOps, plus training the image model. It runs on Azure and deploys through GitHub Actions.
+**What I did**
 
-`Azure` `GitHub Actions` `TensorFlow` `Python` `Spring Boot` `Flutter`
+- Software architecture, cloud and DevOps on Azure
+- Continuous deployment of the API and web app to Azure Container Apps, with database migrations and secrets from Key Vault
+- Retraining service that decrypts donated photos, filters faces and duplicates, fine-tunes MobileNetV3 and exports it to TFLite
+- In-app model updates with integrity checks, and signed APKs delivered through Firebase App Distribution
+
+| | |
+|:---|:---|
+| **Technologies** | Python, FastAPI, PostgreSQL + pgvector, TensorFlow / TFLite, Flutter, Vue, Docker |
+| **Services** | Azure Container Apps, Container Instances, Container Registry, Key Vault, Blob Storage, Azure OpenAI, Firebase, GitHub Actions |
 
 [Organization](https://github.com/WawaQhali)
 
-### EMSafe: electromagnetic load monitoring
+### EMSafe: electromagnetic exposure monitoring
 
-Platform that simulates and analyzes the electromagnetic load of home appliances. IoT sensors and role-based access are in progress.
+IoT platform that measures electromagnetic fields in homes and industrial plants, warns people in real time and forecasts worker exposure. Team project.
 
-**My part:** REST backend design and the AWS deployment on EC2 and S3.
+**What I did**
 
-`AWS EC2` `AWS S3` `Spring Boot` `Angular` `IoT`
+- Backend reorganized into bounded contexts (DDD), including the occupational health module with shifts, alerts and compliance reports
+- AI Forecasting and MQTT ingestion as separate microservices
+- Angular web app: dashboards, radiation maps, live alerts and the safety officer portal
+- Docker images, CI and deployment to Azure; the first version ran on AWS EC2 and S3
 
-[Organization](https://github.com/EMSafeUPC)
+| | |
+|:---|:---|
+| **Technologies** | Java, Spring Boot, Angular, Flutter, Python, Flask, MySQL, Flyway, MQTT, WebSocket, ESP32, Docker |
+| **Services** | Azure Container Apps, Container Registry, Static Web Apps, TiDB Cloud, Gemini API, AWS EC2 and S3, GitHub Actions |
+
+[Organization](https://github.com/Aquitectura-Emergente) · [First version](https://github.com/EMSafeUPC)
 
 ### RingenSoft: anchovy route optimizer
 
-Calculates efficient collection routes for the fishing industry to cut operating costs and delivery times.
+Plans fishing routes off the Peruvian coast using satellite and weather data, to cut fuel costs and travel time.
 
-**My part:** backend logic for locating anchovy schools and computing routes. I also lead the current refactor.
+**What I did**
 
-`FastAPI` `Python` `Angular` `MySQL`
+- Backend and frontend development, plus the current refactor
+- Route optimizer (greedy, Or-opt and 2-opt) that balances distance and fuel use
+- Live ocean data: sea temperature and chlorophyll from NOAA, weather and currents from Open-Meteo
+- Fleet dashboard with maps, trip catches, closed seasons, sea alerts and SOS
+- CI and deployment of both apps
 
-[Organization](https://github.com/RingenSoft)
+| | |
+|:---|:---|
+| **Technologies** | Python, FastAPI, SQLAlchemy, PostgreSQL, scikit-learn, Angular, Leaflet, Chart.js, PWA, Docker |
+| **Services** | Supabase, Render, Vercel, NOAA ERDDAP, Open-Meteo, Twilio, GitHub Actions |
+
+[Live demo](https://ringen-soft-front-end.vercel.app) · [Organization](https://github.com/RingenSoft)
 
 ### HogarFin: mortgage finance platform
 
-Builds MiVivienda credit schedules for real estate advisors in Peru, with VAN, TIR and TCEA, grace periods, PEN and USD, and 18 banking entities.
+Builds MiVivienda credit schedules for real estate advisors in Peru, with VAN, TIR and TCEA, grace periods, PEN and USD, and 18 banking entities. Built by two people.
 
-`Next.js` `Tailwind CSS` `Supabase` `Vercel`
+**What I did**
+
+- Credit simulation module, simulation history and side-by-side comparison
+- Landing page, dashboard, settings and help center
+- Refactor of simulations, clients and properties into hooks, components and utilities
+
+| | |
+|:---|:---|
+| **Technologies** | Next.js, React, TypeScript, Tailwind CSS, Recharts |
+| **Services** | Supabase (database and auth), Vercel |
 
 [Live demo](https://hogar-fin-web-app.vercel.app/) · [Organization](https://github.com/Finanzas-e-Ingeneria-Economica)
 
@@ -74,6 +108,9 @@ Builds MiVivienda credit schedules for real estate advisors in Peru, with VAN, T
 
 ![Azure](https://img.shields.io/badge/Azure-1f2335?style=for-the-badge)
 ![AWS](https://img.shields.io/badge/AWS-1f2335?style=for-the-badge)
+![Vercel](https://img.shields.io/badge/Vercel-1f2335?style=for-the-badge&logo=vercel&logoColor=7aa2f7)
+![Render](https://img.shields.io/badge/Render-1f2335?style=for-the-badge&logo=render&logoColor=7aa2f7)
+![Firebase](https://img.shields.io/badge/Firebase-1f2335?style=for-the-badge&logo=firebase&logoColor=7aa2f7)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-1f2335?style=for-the-badge&logo=githubactions&logoColor=7aa2f7)
 ![Docker](https://img.shields.io/badge/Docker-1f2335?style=for-the-badge&logo=docker&logoColor=7aa2f7)
 ![Linux](https://img.shields.io/badge/Linux-1f2335?style=for-the-badge&logo=linux&logoColor=7aa2f7)
@@ -83,10 +120,14 @@ Builds MiVivienda credit schedules for real estate advisors in Peru, with VAN, T
 
 ![Python](https://img.shields.io/badge/Python-1f2335?style=for-the-badge&logo=python&logoColor=7aa2f7)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-1f2335?style=for-the-badge&logo=tensorflow&logoColor=7aa2f7)
+![Azure OpenAI](https://img.shields.io/badge/Azure%20OpenAI-1f2335?style=for-the-badge)
+![Gemini](https://img.shields.io/badge/Gemini-1f2335?style=for-the-badge&logo=googlegemini&logoColor=7aa2f7)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-1f2335?style=for-the-badge&logo=scikitlearn&logoColor=7aa2f7)
 ![FastAPI](https://img.shields.io/badge/FastAPI-1f2335?style=for-the-badge&logo=fastapi&logoColor=7aa2f7)
 ![Java](https://img.shields.io/badge/Java-1f2335?style=for-the-badge&logo=openjdk&logoColor=7aa2f7)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-1f2335?style=for-the-badge&logo=springboot&logoColor=7aa2f7)
 ![.NET](https://img.shields.io/badge/.NET-1f2335?style=for-the-badge&logo=dotnet&logoColor=7aa2f7)
+![MQTT](https://img.shields.io/badge/MQTT-1f2335?style=for-the-badge&logo=mqtt&logoColor=7aa2f7)
 
 **Testing**
 
@@ -97,6 +138,7 @@ Builds MiVivienda credit schedules for real estate advisors in Peru, with VAN, T
 **Data**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1f2335?style=for-the-badge&logo=postgresql&logoColor=7aa2f7)
+![pgvector](https://img.shields.io/badge/pgvector-1f2335?style=for-the-badge)
 ![MySQL](https://img.shields.io/badge/MySQL-1f2335?style=for-the-badge&logo=mysql&logoColor=7aa2f7)
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-1f2335?style=for-the-badge)
 ![MongoDB](https://img.shields.io/badge/MongoDB-1f2335?style=for-the-badge&logo=mongodb&logoColor=7aa2f7)
@@ -112,7 +154,7 @@ Builds MiVivienda credit schedules for real estate advisors in Peru, with VAN, T
 <summary><b>Also worked with</b></summary>
 <br>
 
-TypeScript, JavaScript, C++, Angular, Vue.js, Next.js, Flutter, Tailwind CSS, Spring Security, JWT, Jenkins, Figma
+TypeScript, JavaScript, C++, Angular, Vue.js, Next.js, Flutter, Flask, Tailwind CSS, Spring Security, JWT, Flyway, WebSocket, Redis, TiDB Cloud, Twilio, Jenkins, Figma
 
 </details>
 
