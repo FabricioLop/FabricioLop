@@ -1,188 +1,79 @@
-<p>
-  <img src="./assets/header.svg" width="100%" alt="Fabricio Lopez, DevOps and AI Engineering. Career pipeline: Backend and QA passed, DevOps and AI Engineering running, DevSecOps queued." />
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/fabricio-lopez-dev/"><img src="https://img.shields.io/badge/LinkedIn-7aa2f7?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="mailto:u202215695@upc.edu.pe"><img src="https://img.shields.io/badge/Email-7aa2f7?style=for-the-badge&logo=gmail&logoColor=1a1b26" alt="Email" /></a>
-  <a href="https://github.com/FabricioLop/FabricioLop/actions/workflows/profile.yml"><img src="https://img.shields.io/github/actions/workflow/status/FabricioLop/FabricioLop/profile.yml?style=for-the-badge&label=profile%20pipeline&labelColor=1f2335" alt="Profile pipeline status" /></a>
-</p>
-
-## About me
+# Hi, I'm Fabricio
 
 <img align="right" src="./qin-shi.gif" width="24%" alt="Animated avatar" />
 
-```yaml
-name: Fabricio Lopez
-alias: ShadowLopez
-location: Lima, Peru
-studies: Software Engineering @ UPC
-experience: QA Trainee @ Visma (2026)
+I study Software Engineering at UPC in Lima, Peru, and work as a QA Trainee at Mandu - Visma. Some people know me as ShadowLopez.
 
-focus:
-  - DevOps: CI/CD, containers, cloud
-  - AI Engineering: models in real apps
-next: DevSecOps
+I like the part where a project reaches the cloud: setting up the pipeline, fighting with permissions and finally seeing it respond. That's why I want to work in DevOps. AI engineering comes next, and backend is what I bring to both.
 
-fuel: Iced Latte
-hobbies: [Anime, Gym, Reading, Tech]
-```
+At work I run the test pipelines in Azure DevOps, check each release before it reaches production and maintain E2E tests with Playwright. Right now I'm learning Terraform, Bicep and Kubernetes.
+
+Away from the keyboard: gym, iced lattes, reading, anime and Pokémon cards.
+
+[Portfolio](https://portafolio-shadow-lopez.vercel.app) · [LinkedIn](https://www.linkedin.com/in/fabricio-lopez-dev/) · [Email](mailto:u202215695@upc.edu.pe)
 
 ## Projects
 
-### Wawa Qhali: skin photo screening with AI
+These are team projects, so I say which part was mine.
 
-Android app that helps parents of children aged 1 to 4 decide whether a rash needs a doctor. The image model runs on the phone, and an LLM with RAG writes the guidance. University project, team of 4.
+### Wawa Qhali
 
-**What I did**
+An Android app for parents who find a rash on their child (ages 1 to 4) and don't know if it needs a doctor. The photo is analyzed on the phone. It guides, it doesn't diagnose.
 
-- Software architecture, cloud and DevOps on Azure
-- Continuous deployment of the API and web app to Azure Container Apps, with database migrations and secrets from Key Vault
-- Retraining service that decrypts donated photos, filters faces and duplicates, fine-tunes MobileNetV3 and exports it to TFLite
-- In-app model updates with integrity checks, and signed APKs delivered through Firebase App Distribution
+I took care of the architecture, the Azure infrastructure and the deployments. I also built the service that retrains the model with photos parents choose to donate, once a doctor has labeled them. If the API doesn't answer after a deploy, the pipeline fails and we find out before the users do.
 
-| | |
-|:---|:---|
-| **Technologies** | Python, FastAPI, PostgreSQL + pgvector, TensorFlow / TFLite, Flutter, Vue, Docker |
-| **Services** | Azure Container Apps, Container Instances, Container Registry, Key Vault, Blob Storage, Azure OpenAI, Firebase, GitHub Actions |
+**Built with:** Python, FastAPI, PostgreSQL, pgvector, TensorFlow, Flutter, Vue, Docker<br>
+**Runs on:** Azure (Container Apps, Container Instances, Key Vault, Blob Storage, OpenAI), Firebase, GitHub Actions
 
-[Organization](https://github.com/WawaQhali)
+[Website](https://wawaqhali.github.io/information/) · [Code](https://github.com/WawaQhali)
 
-### EMSafe: electromagnetic exposure monitoring
+### EMSafe
 
-IoT platform that measures electromagnetic fields in homes and industrial plants, warns people in real time and forecasts worker exposure. Team project.
+Measures electromagnetic fields in homes and factories with ESP32 sensors, and warns people when the exposure gets too high.
 
-**What I did**
+It started as a course project on AWS (EC2 and S3) and we later moved it to Azure. I worked mostly on the backend: I reorganized it by domain, wrote the occupational health module, and split sensor ingestion and AI forecasting into their own services. I also built a good part of the Angular web app.
 
-- Backend reorganized into bounded contexts (DDD), including the occupational health module with shifts, alerts and compliance reports
-- AI Forecasting and MQTT ingestion as separate microservices
-- Angular web app: dashboards, radiation maps, live alerts and the safety officer portal
-- Docker images, CI and deployment to Azure; the first version ran on AWS EC2 and S3
+**Built with:** Java, Spring Boot, Angular, Flutter, Python, Flask, MySQL, MQTT, Docker<br>
+**Runs on:** Azure (Container Apps, Static Web Apps), TiDB Cloud, Gemini API, GitHub Actions
 
-| | |
-|:---|:---|
-| **Technologies** | Java, Spring Boot, Angular, Flutter, Python, Flask, MySQL, Flyway, MQTT, WebSocket, ESP32, Docker |
-| **Services** | Azure Container Apps, Container Registry, Static Web Apps, TiDB Cloud, Gemini API, AWS EC2 and S3, GitHub Actions |
+[Website](https://front-end-beige-nu.vercel.app) · [Code](https://github.com/Aquitectura-Emergente) · [First version](https://github.com/EMSafeUPC)
 
-[Organization](https://github.com/Aquitectura-Emergente) · [First version](https://github.com/EMSafeUPC)
+### RingenSoft
 
-### RingenSoft: anchovy route optimizer
+Helps anchovy fishing boats in Peru decide where to go. It reads sea temperature, chlorophyll, waves and wind, scores each zone and suggests three routes: balanced, best zones or least fuel.
 
-Plans fishing routes off the Peruvian coast using satellite and weather data, to cut fuel costs and travel time.
+<img src="./assets/ringensoft.webp" width="100%" alt="RingenSoft showing a fishing route from Chimbote with distance, fuel and sea conditions" />
 
-**What I did**
+I wrote the backend, the route algorithm and the web app, and I'm still improving it.
 
-- Backend and frontend development, plus the current refactor
-- Route optimizer (greedy, Or-opt and 2-opt) that balances distance and fuel use
-- Live ocean data: sea temperature and chlorophyll from NOAA, weather and currents from Open-Meteo
-- Fleet dashboard with maps, trip catches, closed seasons, sea alerts and SOS
-- CI and deployment of both apps
+**Built with:** Python, FastAPI, PostgreSQL, scikit-learn, Angular, Leaflet, Docker<br>
+**Runs on:** Supabase, Render, Vercel, with data from NOAA and Open-Meteo
 
-| | |
-|:---|:---|
-| **Technologies** | Python, FastAPI, SQLAlchemy, PostgreSQL, scikit-learn, Angular, Leaflet, Chart.js, PWA, Docker |
-| **Services** | Supabase, Render, Vercel, NOAA ERDDAP, Open-Meteo, Twilio, GitHub Actions |
+[Try it](https://ringen-soft-front-end.vercel.app) · [Code](https://github.com/RingenSoft)
 
-[Live demo](https://ringen-soft-front-end.vercel.app) · [Organization](https://github.com/RingenSoft)
+### HogarFin
 
-### HogarFin: mortgage finance platform
+A mortgage simulator for real estate advisors in Peru. It builds the full MiVivienda payment schedule, in soles or dollars, and compares options across 18 banks and lenders.
 
-Builds MiVivienda credit schedules for real estate advisors in Peru, with VAN, TIR and TCEA, grace periods, PEN and USD, and 18 banking entities. Built by two people.
+Two of us built it. I did much of the simulator, the history and comparison screens, the dashboard and the landing page.
 
-**What I did**
+**Built with:** Next.js, React, TypeScript, Tailwind CSS<br>
+**Runs on:** Supabase, Vercel
 
-- Credit simulation module, simulation history and side-by-side comparison
-- Landing page, dashboard, settings and help center
-- Refactor of simulations, clients and properties into hooks, components and utilities
+[Try it](https://hogar-fin-web-app.vercel.app/) · [Code](https://github.com/Finanzas-e-Ingeneria-Economica)
 
-| | |
-|:---|:---|
-| **Technologies** | Next.js, React, TypeScript, Tailwind CSS, Recharts |
-| **Services** | Supabase (database and auth), Vercel |
+## What I work with
 
-[Live demo](https://hogar-fin-web-app.vercel.app/) · [Organization](https://github.com/Finanzas-e-Ingeneria-Economica)
+**Cloud and DevOps:** Azure, AWS, GitHub Actions, Docker, Linux, Git, Jenkins<br>
+**Backend:** Python, FastAPI, Java, Spring Boot, .NET<br>
+**AI:** TensorFlow, scikit-learn, Azure OpenAI, Gemini<br>
+**Data:** PostgreSQL, MySQL, SQL Server, MongoDB, Supabase<br>
+**Testing:** Playwright, Cypress, Postman<br>
+**Frontend and mobile:** TypeScript, Angular, Next.js, Vue, Flutter
 
-## Stack
+## Courses and certificates
 
-**Cloud and DevOps**
-
-![Azure](https://img.shields.io/badge/Azure-1f2335?style=for-the-badge)
-![AWS](https://img.shields.io/badge/AWS-1f2335?style=for-the-badge)
-![Vercel](https://img.shields.io/badge/Vercel-1f2335?style=for-the-badge&logo=vercel&logoColor=7aa2f7)
-![Render](https://img.shields.io/badge/Render-1f2335?style=for-the-badge&logo=render&logoColor=7aa2f7)
-![Firebase](https://img.shields.io/badge/Firebase-1f2335?style=for-the-badge&logo=firebase&logoColor=7aa2f7)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-1f2335?style=for-the-badge&logo=githubactions&logoColor=7aa2f7)
-![Docker](https://img.shields.io/badge/Docker-1f2335?style=for-the-badge&logo=docker&logoColor=7aa2f7)
-![Linux](https://img.shields.io/badge/Linux-1f2335?style=for-the-badge&logo=linux&logoColor=7aa2f7)
-![Git](https://img.shields.io/badge/Git-1f2335?style=for-the-badge&logo=git&logoColor=7aa2f7)
-
-**AI and backend**
-
-![Python](https://img.shields.io/badge/Python-1f2335?style=for-the-badge&logo=python&logoColor=7aa2f7)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-1f2335?style=for-the-badge&logo=tensorflow&logoColor=7aa2f7)
-![Azure OpenAI](https://img.shields.io/badge/Azure%20OpenAI-1f2335?style=for-the-badge)
-![Gemini](https://img.shields.io/badge/Gemini-1f2335?style=for-the-badge&logo=googlegemini&logoColor=7aa2f7)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-1f2335?style=for-the-badge&logo=scikitlearn&logoColor=7aa2f7)
-![FastAPI](https://img.shields.io/badge/FastAPI-1f2335?style=for-the-badge&logo=fastapi&logoColor=7aa2f7)
-![Java](https://img.shields.io/badge/Java-1f2335?style=for-the-badge&logo=openjdk&logoColor=7aa2f7)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-1f2335?style=for-the-badge&logo=springboot&logoColor=7aa2f7)
-![.NET](https://img.shields.io/badge/.NET-1f2335?style=for-the-badge&logo=dotnet&logoColor=7aa2f7)
-![MQTT](https://img.shields.io/badge/MQTT-1f2335?style=for-the-badge&logo=mqtt&logoColor=7aa2f7)
-
-**Testing**
-
-![Playwright](https://img.shields.io/badge/Playwright-1f2335?style=for-the-badge)
-![Cypress](https://img.shields.io/badge/Cypress-1f2335?style=for-the-badge&logo=cypress&logoColor=7aa2f7)
-![Postman](https://img.shields.io/badge/Postman-1f2335?style=for-the-badge&logo=postman&logoColor=7aa2f7)
-
-**Data**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1f2335?style=for-the-badge&logo=postgresql&logoColor=7aa2f7)
-![pgvector](https://img.shields.io/badge/pgvector-1f2335?style=for-the-badge)
-![MySQL](https://img.shields.io/badge/MySQL-1f2335?style=for-the-badge&logo=mysql&logoColor=7aa2f7)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-1f2335?style=for-the-badge)
-![MongoDB](https://img.shields.io/badge/MongoDB-1f2335?style=for-the-badge&logo=mongodb&logoColor=7aa2f7)
-![Supabase](https://img.shields.io/badge/Supabase-1f2335?style=for-the-badge&logo=supabase&logoColor=7aa2f7)
-
-**Learning now**
-
-![Terraform](https://img.shields.io/badge/Terraform-1f2335?style=for-the-badge&logo=terraform&logoColor=e0af68)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-1f2335?style=for-the-badge&logo=kubernetes&logoColor=e0af68)
-![Ansible](https://img.shields.io/badge/Ansible-1f2335?style=for-the-badge&logo=ansible&logoColor=e0af68)
-
-<details>
-<summary><b>Also worked with</b></summary>
-<br>
-
-TypeScript, JavaScript, C++, Angular, Vue.js, Next.js, Flutter, Flask, Tailwind CSS, Spring Security, JWT, Flyway, WebSocket, Redis, TiDB Cloud, Twilio, Jenkins, Figma
-
-</details>
-
-## Roadmap
-
-**1. DevOps** (running)
-
-- [x] Ship an app to Azure with CI/CD in GitHub Actions
-- [x] Deploy to AWS with EC2 and S3
-- [ ] AWS Certified Cloud Practitioner
-- [ ] Infrastructure as Code with Terraform
-- [ ] Kubernetes
-
-**2. AI Engineering** (running)
-
-- [x] Train an image model for a mobile app
-- [ ] AWS Certified AI Practitioner
-- [ ] LLM apps with RAG and evaluations
-- [ ] MLOps: version, deploy and monitor models
-
-**3. DevSecOps** (queued)
-
-- [x] Google cybersecurity courses
-- [ ] Dependency, image and secret scanning in every pipeline
-- [ ] SAST and DAST as merge gates
-- [ ] Policy as code and cloud hardening
-
-## Certifications
+In August 2026 I went to Buenos Aires for a 30-hour [certification in Cybersecurity with AI at ITBA](https://view.pok.tech/c/7b856d6f-f3b8-415c-bb27-c88b9534dae0), which included a SOAR hackathon. Next on my list is AWS Cloud Practitioner.
 
 <details>
 <summary><b>Security, cloud and infrastructure (10)</b></summary>
@@ -243,13 +134,4 @@ TypeScript, JavaScript, C++, Angular, Vue.js, Next.js, Flutter, Flask, Tailwind 
   <img src="./profile/top-langs.svg" height="170" alt="Most used languages" />
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg" />
-  <img src="./profile/snake.svg" width="100%" alt="Snake eating my contribution graph" />
-</picture>
-
-<sub>These cards are built every day by [my own GitHub Actions workflow](./.github/workflows/profile.yml), with pinned actions and least-privilege permissions.</sub>
-
----
-
-<p align="center">Open to junior DevOps, cloud and AI engineering roles, and internships. <a href="https://www.linkedin.com/in/fabricio-lopez-dev/"><b>Let's talk on LinkedIn</b></a>.</p>
+I'm looking for a junior role or internship in DevOps, cloud or AI engineering. If you have something in mind, [write to me on LinkedIn](https://www.linkedin.com/in/fabricio-lopez-dev/).

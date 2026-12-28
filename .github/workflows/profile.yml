@@ -43,14 +43,6 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: "true"
 
-      - name: Contribution snake
-        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            profile/snake.svg?color_snake=#7aa2f7
-            profile/snake-dark.svg?palette=github-dark&color_snake=#e0af68&color_dots=#1f2335,#2f3d68,#4a63a8,#5f82d6,#7aa2f7
-
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
