@@ -6,7 +6,7 @@ I study Software Engineering at UPC in Lima, Peru, and work as a QA Trainee at M
 
 I like the part where a project reaches the cloud: setting up the pipeline, fighting with permissions and finally seeing it respond. That's why I want to work in DevOps. AI engineering comes next, and backend is what I bring to both.
 
-At work I run the test pipelines in Azure DevOps, check each release before it reaches production and maintain E2E tests with Playwright. Right now I'm learning Terraform, Bicep and Kubernetes.
+At work I run the test pipelines in Azure DevOps, check each release before it reaches production and maintain E2E tests with Playwright.
 
 Away from the keyboard: gym, iced lattes, reading, anime and Pokémon cards.
 
@@ -20,56 +20,126 @@ These are team projects, so I say which part was mine.
 
 An Android app for parents who find a rash on their child (ages 1 to 4) and don't know if it needs a doctor. The photo is analyzed on the phone. It guides, it doesn't diagnose.
 
-I took care of the architecture, the Azure infrastructure and the deployments. I also built the service that retrains the model with photos parents choose to donate, once a doctor has labeled them. If the API doesn't answer after a deploy, the pipeline fails and we find out before the users do.
-
-**Built with:** Python, FastAPI, PostgreSQL, pgvector, TensorFlow, Flutter, Vue, Docker<br>
-**Runs on:** Azure (Container Apps, Container Instances, Key Vault, Blob Storage, OpenAI), Firebase, GitHub Actions
-
-[Website](https://wawaqhali.github.io/information/) · [Code](https://github.com/WawaQhali)
+<table>
+<tr>
+<td width="150"><b>My part</b></td>
+<td width="700">Architecture, Azure infrastructure and deployments. I also built the service that retrains the model with photos parents choose to donate, once a doctor has labeled them.</td>
+</tr>
+<tr>
+<td width="150"><b>Built with</b></td>
+<td width="700">Python, FastAPI, PostgreSQL, pgvector, TensorFlow, Flutter, Vue, Docker</td>
+</tr>
+<tr>
+<td width="150"><b>Runs on</b></td>
+<td width="700">Azure (Container Apps, Container Instances, Key Vault, Blob Storage, OpenAI), Firebase, GitHub Actions</td>
+</tr>
+<tr>
+<td width="150"><b>Links</b></td>
+<td width="700"><a href="https://wawaqhali.github.io/information/">Website</a> · <a href="https://github.com/WawaQhali">Code</a></td>
+</tr>
+</table>
 
 ### EMSafe
 
-Measures electromagnetic fields in homes and factories with ESP32 sensors, and warns people when the exposure gets too high.
+Measures electromagnetic fields in homes and factories with ESP32 sensors, and warns people when the exposure gets too high. It started as a course project on AWS and we later moved it to Azure.
 
-It started as a course project on AWS (EC2 and S3) and we later moved it to Azure. I worked mostly on the backend: I reorganized it by domain, wrote the occupational health module, and split sensor ingestion and AI forecasting into their own services. I also built a good part of the Angular web app.
-
-**Built with:** Java, Spring Boot, Angular, Flutter, Python, Flask, MySQL, MQTT, Docker<br>
-**Runs on:** Azure (Container Apps, Static Web Apps), TiDB Cloud, Gemini API, GitHub Actions
-
-[Website](https://front-end-beige-nu.vercel.app) · [Code](https://github.com/Aquitectura-Emergente) · [First version](https://github.com/EMSafeUPC)
+<table>
+<tr>
+<td width="150"><b>My part</b></td>
+<td width="700">Mostly backend: I reorganized it by domain, wrote the occupational health module, and split sensor ingestion and AI forecasting into their own services. I also built a good part of the Angular web app.</td>
+</tr>
+<tr>
+<td width="150"><b>Built with</b></td>
+<td width="700">Java, Spring Boot, Angular, Flutter, Python, Flask, MySQL, MQTT, Docker</td>
+</tr>
+<tr>
+<td width="150"><b>Runs on</b></td>
+<td width="700">Azure (Container Apps, Static Web Apps), TiDB Cloud, Gemini API, GitHub Actions. First version on AWS (EC2, S3)</td>
+</tr>
+<tr>
+<td width="150"><b>Links</b></td>
+<td width="700"><a href="https://front-end-beige-nu.vercel.app">Website</a> · <a href="https://github.com/Aquitectura-Emergente">Code</a> · <a href="https://github.com/EMSafeUPC">First version</a></td>
+</tr>
+</table>
 
 ### RingenSoft
 
 Helps anchovy fishing boats in Peru decide where to go. It reads sea temperature, chlorophyll, waves and wind, scores each zone and suggests three routes: balanced, best zones or least fuel.
 
-<img src="./assets/ringensoft.webp" width="100%" alt="RingenSoft showing a fishing route from Chimbote with distance, fuel and sea conditions" />
-
-I wrote the backend, the route algorithm and the web app, and I'm still improving it.
-
-**Built with:** Python, FastAPI, PostgreSQL, scikit-learn, Angular, Leaflet, Docker<br>
-**Runs on:** Supabase, Render, Vercel, with data from NOAA and Open-Meteo
-
-[Try it](https://ringen-soft-front-end.vercel.app) · [Code](https://github.com/RingenSoft)
+<table>
+<tr>
+<td width="150"><b>My part</b></td>
+<td width="700">The backend, the route algorithm and the web app. I'm still improving it.</td>
+</tr>
+<tr>
+<td width="150"><b>Built with</b></td>
+<td width="700">Python, FastAPI, PostgreSQL, scikit-learn, Angular, Leaflet, Docker</td>
+</tr>
+<tr>
+<td width="150"><b>Runs on</b></td>
+<td width="700">Supabase, Render, Vercel, with data from NOAA and Open-Meteo</td>
+</tr>
+<tr>
+<td width="150"><b>Links</b></td>
+<td width="700"><a href="https://ringen-soft-front-end.vercel.app">Try it</a> · <a href="https://github.com/RingenSoft">Code</a></td>
+</tr>
+</table>
 
 ### HogarFin
 
 A mortgage simulator for real estate advisors in Peru. It builds the full MiVivienda payment schedule, in soles or dollars, and compares options across 18 banks and lenders.
 
-Two of us built it. I did much of the simulator, the history and comparison screens, the dashboard and the landing page.
-
-**Built with:** Next.js, React, TypeScript, Tailwind CSS<br>
-**Runs on:** Supabase, Vercel
-
-[Try it](https://hogar-fin-web-app.vercel.app/) · [Code](https://github.com/Finanzas-e-Ingeneria-Economica)
+<table>
+<tr>
+<td width="150"><b>My part</b></td>
+<td width="700">Two of us built it. I did much of the simulator, the history and comparison screens, the dashboard and the landing page.</td>
+</tr>
+<tr>
+<td width="150"><b>Built with</b></td>
+<td width="700">Next.js, React, TypeScript, Tailwind CSS</td>
+</tr>
+<tr>
+<td width="150"><b>Runs on</b></td>
+<td width="700">Supabase, Vercel</td>
+</tr>
+<tr>
+<td width="150"><b>Links</b></td>
+<td width="700"><a href="https://hogar-fin-web-app.vercel.app/">Try it</a> · <a href="https://github.com/Finanzas-e-Ingeneria-Economica">Code</a></td>
+</tr>
+</table>
 
 ## What I work with
 
-**Cloud and DevOps:** Azure, AWS, GitHub Actions, Docker, Linux, Git, Jenkins<br>
-**Backend:** Python, FastAPI, Java, Spring Boot, .NET<br>
-**AI:** TensorFlow, scikit-learn, Azure OpenAI, Gemini<br>
-**Data:** PostgreSQL, MySQL, SQL Server, MongoDB, Supabase<br>
-**Testing:** Playwright, Cypress, Postman<br>
-**Frontend and mobile:** TypeScript, Angular, Next.js, Vue, Flutter
+<table>
+<tr>
+<td width="150"><b>Cloud and DevOps</b></td>
+<td width="700">Azure, AWS, GitHub Actions, Docker, Linux, Git, Jenkins</td>
+</tr>
+<tr>
+<td width="150"><b>Backend</b></td>
+<td width="700">Python, FastAPI, Java, Spring Boot, .NET</td>
+</tr>
+<tr>
+<td width="150"><b>AI</b></td>
+<td width="700">TensorFlow, scikit-learn, Azure OpenAI, Gemini</td>
+</tr>
+<tr>
+<td width="150"><b>Data</b></td>
+<td width="700">PostgreSQL, MySQL, SQL Server, MongoDB, Supabase</td>
+</tr>
+<tr>
+<td width="150"><b>Testing</b></td>
+<td width="700">Playwright, Cypress, Postman</td>
+</tr>
+<tr>
+<td width="150"><b>Frontend and mobile</b></td>
+<td width="700">TypeScript, Angular, Next.js, Vue, Flutter</td>
+</tr>
+<tr>
+<td width="150"><b>Learning now</b></td>
+<td width="700">Terraform, Bicep, Kubernetes</td>
+</tr>
+</table>
 
 ## Courses and certificates
 
