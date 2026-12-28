@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<title id="t">Fabricio Lopez, DevOps and AI Engineering</title>
+<desc id="d">Career drawn as a CI/CD pipeline: Backend and QA passed, DevOps and AI Engineering running, DevSecOps queued.</desc>
+<style>.spin{animation:s 1.4s linear infinite}.flow{animation:f 1s linear infinite}@keyframes s{to{transform:rotate(360deg)}}@keyframes f{to{stroke-dashoffset:-10}}@media(prefers-reduced-motion:reduce){.spin,.flow{animation:none}}</style>
+<rect x=".75" y=".75" width="918.5" height="428.5" rx="12" fill="#1a1b26" stroke="#414868" stroke-width="1.5"/>
+<text x="32" y="86" font-size="54" font-weight="700" letter-spacing="-1" fill="#c0caf5">Fabricio Lopez</text>
+<text x="33" y="125" font-size="23" fill="#7aa2f7">DevOps &amp; AI Engineering</text>
+<text x="33" y="157" font-size="17" fill="#a9b1d6">I build it, test it and ship it. Learning to secure it. Lima, Peru.</text>
+<path d="M222 303.0H254" fill="none" stroke="#9ece6a" stroke-width="2.5"/>
+<path d="M444 303.0C462 303.0 458 251.0 476 251.0" fill="none" stroke="#e0af68" stroke-width="2.5" class="flow" stroke-dasharray="5 5"/>
+<path d="M666 251.0C684 251.0 680 303.0 698 303.0" fill="none" stroke="#565f89" stroke-width="2.5" stroke-dasharray="3 5"/>
+<path d="M444 303.0C462 303.0 458 355.0 476 355.0" fill="none" stroke="#e0af68" stroke-width="2.5" class="flow" stroke-dasharray="5 5"/>
+<path d="M666 355.0C684 355.0 680 303.0 698 303.0" fill="none" stroke="#565f89" stroke-width="2.5" stroke-dasharray="3 5"/>
+<rect x="32" y="264" width="190" height="78" rx="8" fill="#1f2335" stroke="#414868" stroke-width="1.5"/><circle cx="56" cy="294" r="10" fill="#9ece6a"/><path d="M51.5 294.5l3.2 3.2 6-6.6" fill="none" stroke="#1a1b26" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><text x="76" y="300" font-size="17" font-weight="600" fill="#c0caf5">Backend</text><text x="76" y="323" font-size="13.5" fill="#a9b1d6">Java, Python, .NET</text>
+<rect x="254" y="264" width="190" height="78" rx="8" fill="#1f2335" stroke="#414868" stroke-width="1.5"/><circle cx="278" cy="294" r="10" fill="#9ece6a"/><path d="M273.5 294.5l3.2 3.2 6-6.6" fill="none" stroke="#1a1b26" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><text x="298" y="300" font-size="17" font-weight="600" fill="#c0caf5">QA</text><text x="298" y="323" font-size="13.5" fill="#a9b1d6">Test automation</text>
+<rect x="476" y="212" width="190" height="78" rx="8" fill="#1f2335" stroke="#e0af68" stroke-width="1.5"/><circle cx="500" cy="242" r="9" fill="none" stroke="#414868" stroke-width="3"/><g transform="translate(500 242)"><path class="spin" d="M0 -9A9 9 0 0 1 9 0" fill="none" stroke="#e0af68" stroke-width="3" stroke-linecap="round"/></g><text x="520" y="248" font-size="17" font-weight="600" fill="#c0caf5">DevOps</text><text x="520" y="271" font-size="13.5" fill="#a9b1d6">CI/CD, Azure, AWS</text>
+<rect x="476" y="316" width="190" height="78" rx="8" fill="#1f2335" stroke="#e0af68" stroke-width="1.5"/><circle cx="500" cy="346" r="9" fill="none" stroke="#414868" stroke-width="3"/><g transform="translate(500 346)"><path class="spin" d="M0 -9A9 9 0 0 1 9 0" fill="none" stroke="#e0af68" stroke-width="3" stroke-linecap="round"/></g><text x="520" y="352" font-size="17" font-weight="600" fill="#c0caf5">AI Engineering</text><text x="520" y="375" font-size="13.5" fill="#a9b1d6">Python, TensorFlow</text>
+<rect x="698" y="264" width="190" height="78" rx="8" fill="#1f2335" stroke="#565f89" stroke-width="1.5" stroke-dasharray="6 5"/><circle cx="722" cy="294" r="9" fill="none" stroke="#787c99" stroke-width="2.5" stroke-dasharray="3.6 3.5"/><text x="742" y="300" font-size="17" font-weight="600" fill="#c0caf5">DevSecOps</text><text x="742" y="323" font-size="13.5" fill="#a9b1d6">Next stage</text>
+</svg>

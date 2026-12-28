@@ -1,213 +1,183 @@
-<table border="0" cellpadding="0" cellspacing="0">
-<tr>
-<td width="60%" valign="top" style="border:none;">
+<p>
+  <img src="./assets/header.svg" width="100%" alt="Fabricio Lopez, DevOps and AI Engineering. Career pipeline: Backend and QA passed, DevOps and AI Engineering running, DevSecOps queued." />
+</p>
 
-```
-███████╗██╗  ██╗ █████╗ ██████╗  ██████╗ ██╗      ██████╗ ██████╗ ███████╗███████╗
-██╔════╝██║  ██║██╔══██╗██╔══██╗██╔═══██╗██║     ██╔═══██╗██╔══██╗██╔════╝╚══███╔╝
-███████╗███████║███████║██║  ██║██║   ██║██║     ██║   ██║██████╔╝█████╗    ███╔╝ 
-╚════██║██╔══██║██╔══██║██║  ██║██║   ██║██║     ██║   ██║██╔═══╝ ██╔══╝   ███╔╝  
-███████║██║  ██║██║  ██║██████╔╝╚██████╔╝███████╗╚██████╔╝██║     ███████╗███████╗
-╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═════╝  ╚═════╝ ╚══════╝ ╚═════╝ ╚═╝     ╚══════╝╚══════╝
-```
+<p align="center">
+  <a href="https://www.linkedin.com/in/fabricio-lopez-dev/"><img src="https://img.shields.io/badge/LinkedIn-7aa2f7?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:u202215695@upc.edu.pe"><img src="https://img.shields.io/badge/Email-7aa2f7?style=for-the-badge&logo=gmail&logoColor=1a1b26" alt="Email" /></a>
+  <a href="https://github.com/FabricioLop/FabricioLop/actions/workflows/profile.yml"><img src="https://img.shields.io/github/actions/workflow/status/FabricioLop/FabricioLop/profile.yml?style=for-the-badge&label=profile%20pipeline&labelColor=1f2335" alt="Profile pipeline status" /></a>
+</p>
 
-### ☁️ Cloud & Backend Engineering · Cybersecurity · DevOps
-### *"Building systems that scale — from anchovy logistics to cloud infrastructure."*
+## About me
 
-<br>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fabricio-lopez-dev/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:u202215695@upc.edu.pe)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/lopezlopezfabricio/)
-[![Profile Views](https://komarev.com/ghpvc/?username=FabricioLop&style=for-the-badge&label=Profile+Views&color=7aa2f7)](https://github.com/FabricioLop)
-
-</td>
-<td width="40%" valign="center" style="border:none;">
-
-<img src="./qin-shi.gif" width="100%" style="border-radius:10px;" alt="ShadowLopez gif"/>
-
-</td>
-</tr>
-</table>
-
----
-
-## 👨‍💻 About Me
+<img align="right" src="./qin-shi.gif" width="24%" alt="Animated avatar" />
 
 ```yaml
 name: Fabricio Lopez
 alias: ShadowLopez
 location: Lima, Peru
-role: Software Engineering Student → Cloud & DevOps Engineer
-university: UPC — Ingeniería de Software
+studies: Software Engineering @ UPC
+experience: QA Trainee @ Visma (2026)
 
 focus:
-  - Cloud Architecture (AWS · Azure)
-  - Backend Engineering (Spring Boot · .NET · FastAPI)
-  - Cybersecurity & Secure System Design
-  - DevOps & Automation Pipelines
-  - Scalable Distributed Systems
-
-currently:
-  - Deepening AWS skills → targeting Cloud Practitioner certification
-  - Exploring Infrastructure as Code (Terraform · Ansible)
-  - Building production-grade backend APIs
+  - DevOps: CI/CD, containers, cloud
+  - AI Engineering: models in real apps
+next: DevSecOps
 
 fuel: Iced Latte
 hobbies: [Anime, Gym, Reading, Tech]
 ```
 
----
+## Projects
 
-## 🚀 Projects
+### Wawa Qhali: skin photo screening with AI
 
-### RingentSoft — Anchovy Route Optimizer
+Mobile app that looks for signs of acute urticaria in a photo and estimates how severe it is, to help people decide whether to see a doctor. University project, team of 4.
 
-Logistics optimization platform that calculates the most efficient anchovy collection routes, reducing operational costs and delivery times for the fishing industry.
+**My part:** software architecture, cloud and DevOps, plus training the image model. It runs on Azure and deploys through GitHub Actions.
 
-| Component | Technology | Status |
-|:---|:---|:---|
-| Frontend | ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) | Completed |
-| Backend | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) | Completed |
-| Database | ![MySQL](https://img.shields.io/badge/MySQL-00000F?style=flat-square&logo=mysql&logoColor=white) | Completed |
+`Azure` `GitHub Actions` `TensorFlow` `Python` `Spring Boot` `Flutter`
 
-[View Organization on GitHub](https://github.com/RingenSoft)
+[Organization](https://github.com/WawaQhali)
 
----
+### EMSafe: electromagnetic load monitoring
 
-### HogarFin — Mortgage Finance Platform
+Platform that simulates and analyzes the electromagnetic load of home appliances. IoT sensors and role-based access are in progress.
 
-Financial software for the Peruvian real estate sector. Automates MiVivienda credit schedules, calculates VAN/TIR indicators, manages Bono Techo Propio, and supports 18 banking entities — built for real estate advisors closing deals with accurate, SBS-compliant data.
+**My part:** REST backend design and the AWS deployment on EC2 and S3.
 
-Key features: French Method payment schedules · Grace period modeling · Multi-currency (PEN/USD) · TCEA calculation · Responsive design for field use.
+`AWS EC2` `AWS S3` `Spring Boot` `Angular` `IoT`
 
-| Component | Technology | Status |
-|:---|:---|:---|
-| Frontend | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) | Completed |
-| Backend & DB | ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) | Completed |
-| Deploy | ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) | Completed |
+[Organization](https://github.com/EMSafeUPC)
 
-[Live Demo](https://hogar-fin-web-app.vercel.app/) · [View Organization on GitHub](https://github.com/Finanzas-e-Ingeneria-Economica)
+### RingenSoft: anchovy route optimizer
 
----
+Calculates efficient collection routes for the fishing industry to cut operating costs and delivery times.
 
-## 🛠️ Tech Stack
+**My part:** backend logic for locating anchovy schools and computing routes. I also lead the current refactor.
 
-<div align="center">
+`FastAPI` `Python` `Angular` `MySQL`
 
-**Languages**
+[Organization](https://github.com/RingenSoft)
 
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+### HogarFin: mortgage finance platform
 
-**Frontend**
+Builds MiVivienda credit schedules for real estate advisors in Peru, with VAN, TIR and TCEA, grace periods, PEN and USD, and 18 banking entities.
 
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+`Next.js` `Tailwind CSS` `Supabase` `Vercel`
 
-**Backend & Security**
+[Live demo](https://hogar-fin-web-app.vercel.app/) · [Organization](https://github.com/Finanzas-e-Ingeneria-Economica)
 
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-F2F4F9?style=for-the-badge&logo=spring-boot&logoColor=green)
-![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=spring-security&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=JSON%20web%20tokens&logoColor=white)
+## Stack
 
-**Cloud & DevOps**
+**Cloud and DevOps**
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-1f2335?style=for-the-badge)
+![AWS](https://img.shields.io/badge/AWS-1f2335?style=for-the-badge)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-1f2335?style=for-the-badge&logo=githubactions&logoColor=7aa2f7)
+![Docker](https://img.shields.io/badge/Docker-1f2335?style=for-the-badge&logo=docker&logoColor=7aa2f7)
+![Linux](https://img.shields.io/badge/Linux-1f2335?style=for-the-badge&logo=linux&logoColor=7aa2f7)
+![Git](https://img.shields.io/badge/Git-1f2335?style=for-the-badge&logo=git&logoColor=7aa2f7)
 
-**Databases**
+**AI and backend**
 
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Python](https://img.shields.io/badge/Python-1f2335?style=for-the-badge&logo=python&logoColor=7aa2f7)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-1f2335?style=for-the-badge&logo=tensorflow&logoColor=7aa2f7)
+![FastAPI](https://img.shields.io/badge/FastAPI-1f2335?style=for-the-badge&logo=fastapi&logoColor=7aa2f7)
+![Java](https://img.shields.io/badge/Java-1f2335?style=for-the-badge&logo=openjdk&logoColor=7aa2f7)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-1f2335?style=for-the-badge&logo=springboot&logoColor=7aa2f7)
+![.NET](https://img.shields.io/badge/.NET-1f2335?style=for-the-badge&logo=dotnet&logoColor=7aa2f7)
 
-**Tools**
+**Testing**
 
-![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-1f2335?style=for-the-badge)
+![Cypress](https://img.shields.io/badge/Cypress-1f2335?style=for-the-badge&logo=cypress&logoColor=7aa2f7)
+![Postman](https://img.shields.io/badge/Postman-1f2335?style=for-the-badge&logo=postman&logoColor=7aa2f7)
 
-</div>
+**Data**
 
----
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1f2335?style=for-the-badge&logo=postgresql&logoColor=7aa2f7)
+![MySQL](https://img.shields.io/badge/MySQL-1f2335?style=for-the-badge&logo=mysql&logoColor=7aa2f7)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-1f2335?style=for-the-badge)
+![MongoDB](https://img.shields.io/badge/MongoDB-1f2335?style=for-the-badge&logo=mongodb&logoColor=7aa2f7)
+![Supabase](https://img.shields.io/badge/Supabase-1f2335?style=for-the-badge&logo=supabase&logoColor=7aa2f7)
 
-## 🎓 Certifications
+**Learning now**
+
+![Terraform](https://img.shields.io/badge/Terraform-1f2335?style=for-the-badge&logo=terraform&logoColor=e0af68)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-1f2335?style=for-the-badge&logo=kubernetes&logoColor=e0af68)
+![Ansible](https://img.shields.io/badge/Ansible-1f2335?style=for-the-badge&logo=ansible&logoColor=e0af68)
 
 <details>
-<summary><b>🔐 Cybersecurity — Google (Coursera) · 8 certificates</b></summary>
+<summary><b>Also worked with</b></summary>
 <br>
 
-| Certificate | Issued | Verify |
-|:---|:---|:---|
-| Foundations of Cybersecurity | Nov 2025 | [TEZN8JZRYLK3](https://www.coursera.org/verify/TEZN8JZRYLK3) |
-| Play It Safe: Manage Security Risks | Nov 2025 | [KS7VWKBOLS2Q](https://www.coursera.org/verify/KS7VWKBOLS2Q) |
-| Connect and Protect: Networks and Network Security | Nov 2025 | [ZS9LITG87PMD](https://www.coursera.org/verify/ZS9LITG87PMD) |
-| Tools of the Trade: Linux and SQL | Nov 2025 | [HACZMH08QR3F](https://www.coursera.org/verify/HACZMH08QR3F) |
-| Assets, Threats, and Vulnerabilities | Dec 2025 | [QAGDM920ZX5D](https://www.coursera.org/verify/QAGDM920ZX5D) |
-| Sound the Alarm: Detection and Response | Dec 2025 | [MA2XWMWIV4AH](https://www.coursera.org/verify/MA2XWMWIV4AH) |
-| Automate Cybersecurity Tasks with Python | Dec 2025 | [CXAZT4OI5UXY](https://www.coursera.org/verify/CXAZT4OI5UXY) |
-| IT Security: Defense against the Digital Dark Arts | Nov 2025 | [RSIVPCGB6BXN](https://www.coursera.org/verify/RSIVPCGB6BXN) |
+TypeScript, JavaScript, C++, Angular, Vue.js, Next.js, Flutter, Tailwind CSS, Spring Security, JWT, Jenkins, Figma
+
+</details>
+
+## Roadmap
+
+**1. DevOps** (running)
+
+- [x] Ship an app to Azure with CI/CD in GitHub Actions
+- [x] Deploy to AWS with EC2 and S3
+- [ ] AWS Certified Cloud Practitioner
+- [ ] Infrastructure as Code with Terraform
+- [ ] Kubernetes
+
+**2. AI Engineering** (running)
+
+- [x] Train an image model for a mobile app
+- [ ] AWS Certified AI Practitioner
+- [ ] LLM apps with RAG and evaluations
+- [ ] MLOps: version, deploy and monitor models
+
+**3. DevSecOps** (queued)
+
+- [x] Google cybersecurity courses
+- [ ] Dependency, image and secret scanning in every pipeline
+- [ ] SAST and DAST as merge gates
+- [ ] Policy as code and cloud hardening
+
+## Certifications
+
+<details>
+<summary><b>Security, cloud and infrastructure (10)</b></summary>
+<br>
+
+| Certificate | Institution | Issued | Verify |
+|:---|:---|:---|:---|
+| Foundations of Cybersecurity | Google | Nov 2025 | [TEZN8JZRYLK3](https://www.coursera.org/verify/TEZN8JZRYLK3) |
+| Play It Safe: Manage Security Risks | Google | Nov 2025 | [KS7VWKBOLS2Q](https://www.coursera.org/verify/KS7VWKBOLS2Q) |
+| Connect and Protect: Networks and Network Security | Google | Nov 2025 | [ZS9LITG87PMD](https://www.coursera.org/verify/ZS9LITG87PMD) |
+| Tools of the Trade: Linux and SQL | Google | Nov 2025 | [HACZMH08QR3F](https://www.coursera.org/verify/HACZMH08QR3F) |
+| Assets, Threats, and Vulnerabilities | Google | Dec 2025 | [QAGDM920ZX5D](https://www.coursera.org/verify/QAGDM920ZX5D) |
+| Sound the Alarm: Detection and Response | Google | Dec 2025 | [MA2XWMWIV4AH](https://www.coursera.org/verify/MA2XWMWIV4AH) |
+| Automate Cybersecurity Tasks with Python | Google | Dec 2025 | [CXAZT4OI5UXY](https://www.coursera.org/verify/CXAZT4OI5UXY) |
+| IT Security: Defense against the Digital Dark Arts | Google | Nov 2025 | [RSIVPCGB6BXN](https://www.coursera.org/verify/RSIVPCGB6BXN) |
+| System Administration and IT Infrastructure Services | Google | Nov 2025 | [NRGPJ7O8PZSW](https://www.coursera.org/verify/NRGPJ7O8PZSW) |
+| Cloud Security Basics | University of Minnesota | Jun 2023 | [5NSUEBNZ6VL8](https://www.coursera.org/verify/5NSUEBNZ6VL8) |
 
 </details>
 
 <details>
-<summary><b>☁️ Cloud & IT Infrastructure — Google (Coursera)</b></summary>
+<summary><b>Data and supply chain analytics (6)</b></summary>
 <br>
 
-| Certificate | Issued | Verify |
-|:---|:---|:---|
-| System Administration and IT Infrastructure Services | Nov 2025 | [NRGPJ7O8PZSW](https://www.coursera.org/verify/NRGPJ7O8PZSW) |
-| Cloud Security Basics — University of Minnesota | Jun 2023 | [5NSUEBNZ6VL8](https://www.coursera.org/verify/5NSUEBNZ6VL8) |
+| Certificate | Institution | Issued | Verify |
+|:---|:---|:---|:---|
+| Supply Chain Analytics Specialization | Rutgers University | Nov 2023 | [29TXXN27EK2X](https://www.coursera.org/verify/29TXXN27EK2X) |
+| Supply Chain Analytics Essentials | Rutgers University | Sep 2023 | [26YYP3X3JJVU](https://www.coursera.org/verify/26YYP3X3JJVU) |
+| Inventory Analytics | Rutgers University | Sep 2023 | [ZE2NYTC4R6UX](https://www.coursera.org/verify/ZE2NYTC4R6UX) |
+| Demand Analytics | Rutgers University | Nov 2023 | [3U36VM2E8PKA](https://www.coursera.org/verify/3U36VM2E8PKA) |
+| Supply Chain Analytics | Rutgers University | Nov 2023 | [7XBV2RETWWUP](https://www.coursera.org/verify/7XBV2RETWWUP) |
+| Business Intelligence and Competitive Analysis | Rutgers University | Oct 2023 | [VS44XHSP2SVZ](https://www.coursera.org/verify/VS44XHSP2SVZ) |
 
 </details>
 
 <details>
-<summary><b>📊 Supply Chain & Data Analytics — Rutgers University (Coursera)</b></summary>
-<br>
-
-| Certificate | Issued | Verify |
-|:---|:---|:---|
-| Supply Chain Analytics Specialization | Nov 2023 | [29TXXN27EK2X](https://www.coursera.org/verify/29TXXN27EK2X) |
-| Supply Chain Analytics Essentials | Sep 2023 | [26YYP3X3JJVU](https://www.coursera.org/verify/26YYP3X3JJVU) |
-| Inventory Analytics | Sep 2023 | [ZE2NYTC4R6UX](https://www.coursera.org/verify/ZE2NYTC4R6UX) |
-| Demand Analytics | Nov 2023 | [3U36VM2E8PKA](https://www.coursera.org/verify/3U36VM2E8PKA) |
-| Supply Chain Analytics | Nov 2023 | [7XBV2RETWWUP](https://www.coursera.org/verify/7XBV2RETWWUP) |
-| Business Intelligence and Competitive Analysis | Oct 2023 | [VS44XHSP2SVZ](https://www.coursera.org/verify/VS44XHSP2SVZ) |
-
-</details>
-
-<details>
-<summary><b>📱 Social Media Marketing — Meta (Coursera)</b></summary>
-<br>
-
-| Certificate | Issued | Verify |
-|:---|:---|:---|
-| Introducción al Marketing en Redes Sociales | Mar 2024 | [NVU9SCY5F4LY](https://www.coursera.org/verify/NVU9SCY5F4LY) |
-| Gestión de Redes Sociales | Mar 2024 | [EWQTRHRD25P9](https://www.coursera.org/verify/EWQTRHRD25P9) |
-| Fundamentos de la Publicidad en Redes Sociales | Apr 2024 | [4F8UGL7JZE5F](https://www.coursera.org/verify/4F8UGL7JZE5F) |
-| Publicidad con Meta | Apr 2024 | [EP7D5KXUVHQU](https://www.coursera.org/verify/EP7D5KXUVHQU) |
-| Medir y Optimizar Campañas de Marketing | Apr 2024 | [9XGS52VTJ9MT](https://www.coursera.org/verify/9XGS52VTJ9MT) |
-
-</details>
-
-<details>
-<summary><b>💡 Other Certifications</b></summary>
+<summary><b>Programming, Agile, Excel and marketing (9)</b></summary>
 <br>
 
 | Certificate | Institution | Issued | Verify |
@@ -216,57 +186,28 @@ Key features: French Method payment schedules · Grace period modeling · Multi-
 | Excel Skills for Business: Intermediate I | Macquarie University | Jun 2025 | [2AV50BPHO58E](https://www.coursera.org/verify/2AV50BPHO58E) |
 | A Programar! Una Introducción a la Programación | U. ORT Uruguay & U. of Edinburgh | Apr 2023 | [TUU7286GZCY4](https://www.coursera.org/verify/TUU7286GZCY4) |
 | Scrum Fundamentals Certified | SCRUMStudy | Jun 2023 | [982605](https://www.scrumstudy.com/certification/verify?type=SFC&number=982605) |
+| Introducción al Marketing en Redes Sociales | Meta | Mar 2024 | [NVU9SCY5F4LY](https://www.coursera.org/verify/NVU9SCY5F4LY) |
+| Gestión de Redes Sociales | Meta | Mar 2024 | [EWQTRHRD25P9](https://www.coursera.org/verify/EWQTRHRD25P9) |
+| Fundamentos de la Publicidad en Redes Sociales | Meta | Apr 2024 | [4F8UGL7JZE5F](https://www.coursera.org/verify/4F8UGL7JZE5F) |
+| Publicidad con Meta | Meta | Apr 2024 | [EP7D5KXUVHQU](https://www.coursera.org/verify/EP7D5KXUVHQU) |
+| Medir y Optimizar Campañas de Marketing | Meta | Apr 2024 | [9XGS52VTJ9MT](https://www.coursera.org/verify/9XGS52VTJ9MT) |
 
 </details>
 
----
+## GitHub activity
 
-## 🗺️ Roadmap
+<p align="center">
+  <img src="./profile/stats.svg" height="170" alt="GitHub stats" />
+  <img src="./profile/top-langs.svg" height="170" alt="Most used languages" />
+</p>
 
-```
-2025 ──────────────────────────────────────────────────── 2026+
-  │                                                          │
-  ├── [x] Google Cybersecurity Professional Certificate      │
-  ├── [x] System Administration & IT Infrastructure          │
-  ├── [x] Supply Chain Analytics Specialization              │
-  │                                                          │
-  ├── [ ] AWS Cloud Practitioner (CCP)  ← in progress        │
-  ├── [ ] Infrastructure as Code (Terraform)                 │
-  ├── [ ] CI/CD Pipelines (GitHub Actions · Jenkins)         │
-  │                                                          │
-  ├── [ ] AWS Solutions Architect – Associate                │
-  ├── [ ] Kubernetes & Container Orchestration               │
-  └── [ ] Full Stack Cloud-Native Applications            ───►
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg" />
+  <img src="./profile/snake.svg" width="100%" alt="Snake eating my contribution graph" />
+</picture>
+
+<sub>These cards are built every day by [my own GitHub Actions workflow](./.github/workflows/profile.yml), with pinned actions and least-privilege permissions.</sub>
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-  <img src="https://github-readme-stats.vercel.app/api?username=FabricioLop&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7aa2f7&text_color=a9b1d6&icon_color=7aa2f7&include_all_commits=true&count_private=true" height="165" alt="GitHub Stats" />
-
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FabricioLop&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7aa2f7&text_color=a9b1d6&langs_count=8" height="165" alt="Top Languages" />
-
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=FabricioLop&theme=tokyonight&hide_border=true&background=0d1117&ring=7aa2f7&fire=7aa2f7&currStreakNum=a9b1d6&sideNums=a9b1d6&sideLabels=7aa2f7&dates=a9b1d6" alt="GitHub Streak" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=FabricioLop&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=7aa2f7&line=7aa2f7&point=a9b1d6" alt="Contribution Graph" />
-</div>
-
----
-
-<div align="center">
-
-Open to internships, collaborations, and junior cloud/backend roles.
-
-**Let's build something scalable together.**
-
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fabricio-lopez-dev/)
-
-</div>
+<p align="center">Open to junior DevOps, cloud and AI engineering roles, and internships. <a href="https://www.linkedin.com/in/fabricio-lopez-dev/"><b>Let's talk on LinkedIn</b></a>.</p>
